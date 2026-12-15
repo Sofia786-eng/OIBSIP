@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+bmi_history.db
+.env
